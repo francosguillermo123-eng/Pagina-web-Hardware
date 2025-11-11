@@ -1,0 +1,107 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>G-HARD | Hardware Gamer Premium</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hardware gamer premium seleccionado. Santa Fe, Argentina. Envíos a todo el país.">
+  <link rel="icon" href="assets/logos/logo-primary.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Background circuit only for sides/layers, not under main content -->
+  <div class="bg-circuit"></div>
+
+  <header class="main-header">
+    <div class="container header-flex">
+      <div class="logo-wrap">
+        <img src="assets/logos/logo-primary.svg" alt="G-HARD Logo" class="main-logo" />
+        <span class="brandname">G-HARD</span>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#catalogo">Productos</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <button id="cart-btn" class="cart-btn" aria-label="Carrito">
+          <img src="assets/images/icons/icon-cart.svg" alt="Carrito">
+          <span class="cart-count" id="cart-count" hidden>0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO CABECERA FULLBG -->
+  <section class="hero">
+    <img src="assets/images/hero/hero-setup.png" loading="eager" alt="Setup gamer elegante" class="hero-bg-img">
+    <div class="hero-overlay">
+      <div class="container hero-content">
+        <h1>
+          Potencia.<br>
+          Estilo.<br>
+          Velocidad.
+        </h1>
+        <p>
+          Hardware gamer premium seleccionado.<br>
+          Santa Fe, Argentina · Envíos a todo el país.
+        </p>
+        <a href="#catalogo" class="btn-main">Ver catálogo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATALOGO con fondo negro puro, solo bordes laterales dejan ver el “circuito” debajo -->
+  <main>
+    <section id="catalogo" class="catalog">
+      <div class="container">
+        <h2>Productos destacados</h2>
+        <div id="products-grid" class="products-grid"></div>
+      </div>
+    </section>
+
+    <section id="nosotros">
+      <div class="container info-box">
+        <h3>Sobre Nosotros</h3>
+        <ul>
+          <li>Santa Fe Capital, Argentina</li>
+          <li>Envíos a todo el país</li>
+          <li>Garantía oficial</li>
+          <li>Asesoría gamer real</li>
+        </ul>
+        <div class="about-icons">
+          <img src="assets/images/icons/icon-shipping.svg" alt="Envíos" class="icon-slim">
+          <img src="assets/images/icons/icon-warranty.svg" alt="Garantía" class="icon-slim">
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="container info-box">
+        <h3>Contacto</h3>
+        <ul>
+          <li>
+            <a href="https://wa.me/5493425236089" target="_blank" rel="noopener" aria-label="WhatsApp G-HARD">
+              <img src="assets/images/icons/icon-phone.svg" alt="" class="icon-slim"> WhatsApp
+            </a>
+          </li>
+          <li>
+            <a href="mailto:info@g-hard.com"><b>Email:</b> info@g-hard.com</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container footer-flex">
+      <div class="footer-brand">
+        <img src="assets/logos/logo-primary.svg" alt="G-HARD" class="footer-logo" />
+        <span>G-HARD</span>
+      </div>
+      <span class="footer-copy">© 2025 G-HARD — Todos los derechos reservados.</span>
+    </div>
+  </footer>
+  <script src="js/scripts.js"></script>
+</body>
+</html>
